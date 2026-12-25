@@ -1,5 +1,69 @@
 [
   {
+    "fp": "a0e571ddd1fc5cf4c1ce2adba372e042",
+    "title": "《神鬼寓言》让离婚代价高昂，你大概没法见一个NPC就娶一个",
+    "summary": "在《神鬼寓言》中你仍然可以娶任何你想娶的人，但如果他们和你离婚，他们会分走你一半的钱",
+    "source": "IGN",
+    "link": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+    "date": "2026-12-25 11:54"
+  },
+  {
+    "fp": "1634f4c91bbf36f9144c7a0d83d83cf3",
+    "title": "《神鬼寓言4》开发者支持“只想搞破坏的玩家”，因为“这本身就很有趣”：“就像撤掉《模拟人生》里泳池的台阶一样”",
+    "summary": "这听起来像是一个挑战。",
+    "source": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+    "date": "2026-12-25 11:54"
+  },
+  {
+    "fp": "d53e80689f0581f583d33c8adeb0c981",
+    "title": "《堡垒之夜》玩家从美国政府再获4800万美元退款",
+    "summary": "这笔赔付是Epic就COPPA违规与FTC达成和解后最新一轮退款。",
+    "source": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+    "date": "2026-12-25 11:54"
+  },
+  {
+    "fp": "851287850a33edb913abfb4954aa9c1f",
+    "title": "《流放之路2》评测：现代动作角色扮演游戏的巅峰之作已然来临",
+    "summary": "在战利品驱动类型游戏中取得了惊人的成就，感觉领先同时代作品数年。",
+    "source": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+    "date": "2026-12-25 11:54"
+  },
+  {
+    "fp": "7a2d71d809ae659fc35e8835c3bdbd33",
+    "title": "《神秘信使》最忠实的玩家因玩游戏过多而大批被封禁",
+    "summary": "《神秘信使》可以说是目前最好的恋爱模拟游戏之一，已经沉寂了大约七年。",
+    "source": "VG247",
+    "link": "https://www.vg247.com/mystic-messenger-ban-wave-thousands-of-hourglasses-anniversary",
+    "date": "2026-12-25 11:54"
+  },
+  {
+    "fp": "7963236d0f551136652b2d8a2df2d29c",
+    "title": "为什么任天堂必须在2027年为Switch 2推出3D马里奥",
+    "summary": "随着Nintendo Switch 2进入第二年，且距《奥德赛》已过去十年，2027年是关键的一年",
+    "source": "Insider Gaming",
+    "link": "https://insider-gaming.com/why-nintendo-must-release-3d-mario-switch-2-2027/",
+    "date": "2026-12-25 11:54"
+  },
+  {
+    "fp": "cec9eaea75a2c93014e3633e46ca6028",
+    "title": "だんじりを絶妙なバランスで乗りこなすアクションゲーム「だんじり野郎」，Steamで配信開始。リリース記念セールで40％オ",
+    "summary": "euphonicは本日，PC用ソフト「だんじり野郎」の配信をSteamで開始した。本作は，日本の祭り文化「だんじり」を題材にしたアクションゲームだ。空中からの着",
+    "source": "4gamer",
+    "link": "https://www.4gamer.net/games/070/G107012/20261225006/",
+    "date": "2026-12-25 11:54"
+  },
+  {
+    "fp": "a7477220a4e277c77ef2f103da9f2ebb",
+    "title": "「クロノ・トリガー」や「スーパーマリオRPG」に影響を受け，往年の名作を現代風にアレンジしたターン制RPG「Sea of",
+    "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「SeaofStars:SunsetEdition」の無料配布を実施してい",
+    "source": "4gamer",
+    "link": "https://www.4gamer.net/games/515/G051559/20261225008/",
+    "date": "2026-12-25 11:54"
+  },
+  {
     "fp": "0fcf252502d013d49a1606516671e9f1",
     "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
     "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。此次更新，",
@@ -334,69 +398,5 @@
     "source": "GameLook",
     "link": "http://www.gamelook.com.cn/2026/12/609347/",
     "date": "2026-12-23 19:41"
-  },
-  {
-    "fp": "aec3375f5a3beb28cbd0ceeb1d9c7926",
-    "title": "《命运：群星》宣布停运，国服上线仅十四个月",
-    "summary": "【GameLook专稿，禁止转载！】 GameLook报道/昨天（12月21日），网易旗下PVE射击手游《命运：群星》宣布停运，距离去年10月国服开服，运营时长",
-    "source": "GameLook",
-    "link": "http://www.gamelook.com.cn/2026/12/609245/",
-    "date": "2026-12-23 19:41"
-  },
-  {
-    "fp": "5c920d40190cf08f25b1f3350620f18e",
-    "title": "《空洞骑士：丝之歌》公布全新免费DLC“钢刃杀手”，围绕刺客夏普打造",
-    "summary": "《空洞骑士：丝之歌》将于2027年推出另一款免费DLC。《钢铁杀手》将让你对抗三位",
-    "source": "IGN",
-    "link": "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer",
-    "date": "2026-12-23 19:41"
-  },
-  {
-    "fp": "6f1d873676099ef77d4ab89d8f7f395d",
-    "title": "Epic现在每天赠送一款免费游戏，下一款是它",
-    "summary": "Epic游戏商城每周继续赠送免费游戏，本周的赠品又是另一款",
-    "source": "GameSpot",
-    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-    "date": "2026-12-23 19:41"
-  },
-  {
-    "fp": "544ae7f8d4a15fb1349cd4e757c04f69",
-    "title": "游戏键盘优惠",
-    "summary": "我们测试过很多游戏键盘，所以让我们帮你找到一款划算的。",
-    "source": "PC Gamer",
-    "link": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-    "date": "2026-12-23 19:41"
-  },
-  {
-    "fp": "9e2416ca72647bf52d0edc10342280dd",
-    "title": "2026年游戏鼠标优惠",
-    "summary": "一个新的小玩意儿对你的游戏设备产生了巨大影响。",
-    "source": "PC Gamer",
-    "link": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
-    "date": "2026-12-23 19:41"
-  },
-  {
-    "fp": "cf7601d22aead808b9dd23a4d8dce22b",
-    "title": "白金工作室暂停Project G.G.开发",
-    "summary": "白金工作室已暂停开发Project G.G.，这款英雄游戏最初于2020年2月公布",
-    "source": "Gematsu",
-    "link": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
-    "date": "2026-12-23 19:41"
-  },
-  {
-    "fp": "561dd4042b5d27420a10e5945bbb2e95",
-    "title": "黄一孟官宣海外AI游戏平台TapTap Play，心动单日股价暴涨近10%",
-    "summary": "【GameLook专稿，禁止转载！】 GameLook报道/12月18日，心动公司CEO黄一孟在海外社交平台宣布上线AI游戏平台TapTap Play。 黄一孟",
-    "source": "GameLook",
-    "link": "http://www.gamelook.com.cn/2026/12/609239/",
-    "date": "2026-12-23 12:03"
-  },
-  {
-    "fp": "15e32b9fd97c64469b3eaf449d38f587",
-    "title": "网易贪腐案一审宣判：11人获刑，最高被判11年",
-    "summary": "【GameLook专稿，禁止转载！】 GameLook报道/近日网易又发生了两件事，其一是昨天（12月21日），网易旗下PVE射击手游《命运：群星》宣布停运，距",
-    "source": "GameLook",
-    "link": "http://www.gamelook.com.cn/2026/12/609245/",
-    "date": "2026-12-23 12:03"
   }
 ]
