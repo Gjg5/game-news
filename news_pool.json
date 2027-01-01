@@ -1,5 +1,37 @@
 [
   {
+    "fp": "4932dd7be3e81ace1b303d2933728937",
+    "title": "《Pragmata》看似又是一款“老爹游戏”，实则远不止于此",
+    "summary": "这篇报道是GameSpot 2026年度最佳庆典的一部分，我们在此回顾我们最喜爱的游戏",
+    "source": "GameSpot",
+    "link": "https://www.gamespot.com/articles/pragmata-looks-like-yet-another-dad-game-but-it-ends-up-being-so-much-more/",
+    "date": "2027-01-01 12:40"
+  },
+  {
+    "fp": "733c17090b2eba13ce8a0c57c743f92b",
+    "title": "沃伦·斯佩克特被取消的潜行游戏开源，工作室命运仍未知",
+    "summary": "盗贼之谊将通过社区延续下去。",
+    "source": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+    "date": "2027-01-01 12:40"
+  },
+  {
+    "fp": "b28758084f337b045a0b0b9776b9d9fd",
+    "title": "女王领域开发商同意不做续作，但下一款想制作生化危机风格游戏",
+    "summary": "埃里克·伯杰认为世界需要更多生存动作游戏，他说得没错。",
+    "source": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+    "date": "2027-01-01 12:40"
+  },
+  {
+    "fp": "51d5449c57267e49e643b81d1e3462eb",
+    "title": "Steamフェスやインディーイベントのスケジュールを今から押さえよう！　2027年上半期ゲームイベントカレンダー",
+    "summary": "2027年1月から6月までに予定されているSteamのフェスや国内のゲームイベントなどを，時系列でまとめて紹介する。Steamの各フェスには，参加してくれたらう",
+    "source": "4gamer",
+    "link": "https://www.4gamer.net/games/038/G003821/20261216052/",
+    "date": "2027-01-01 12:40"
+  },
+  {
     "fp": "a9cceaadec645fc7a6d5dbf40e12f093",
     "title": "最大的电子游戏秘密与彩蛋：2026年版",
     "summary": "这篇报道是GameSpot 2026年度最佳庆典的一部分，我们在此回顾我们最喜爱的游戏",
@@ -366,37 +398,5 @@
     "source": "4gamer",
     "link": "https://www.4gamer.net/games/991/G999110/20261221027/",
     "date": "2026-12-30 12:11"
-  },
-  {
-    "fp": "0295ff9b53945e5cc5c70f2588f4e43e",
-    "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
-    "summary": "IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。一旦领取永久入库，限时 24 小时。下",
-    "source": "IT之家",
-    "link": "https://www.ithome.com/1/049/438.htm",
-    "date": "2026-12-30 05:00"
-  },
-  {
-    "fp": "6bed4ab55d03ed0a069318bc22afb23c",
-    "title": "2026年最洗脑的游戏歌曲",
-    "summary": "GameSpot团队评选出他们最喜爱的2026年游戏歌曲。从《时之笛》到《侠盗猎车手》",
-    "source": "GameSpot",
-    "link": "https://www.gamespot.com/videos/the-catchiest-gaming-songs-of-2026/",
-    "date": "2026-12-30 05:00"
-  },
-  {
-    "fp": "5dfe442fb2149650403b45f31374dcad",
-    "title": "Steam上的劣质游戏是个问题，但Valve更严格的审核并非良策",
-    "summary": "今年Steam上发布了超过35,000款游戏。我们该何去何从？",
-    "source": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-    "date": "2026-12-30 05:00"
-  },
-  {
-    "fp": "f60b23c9e6dcdad3e9b9a6f954b81800",
-    "title": "索尼更新PlayStation隐私政策，允许其“利用用户数据开发和训练AI”，且无法选择退出",
-    "summary": "我在修改协议，祈祷我不要再改下去了。",
-    "source": "PC Gamer",
-    "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-    "date": "2026-12-30 05:00"
   }
 ]
